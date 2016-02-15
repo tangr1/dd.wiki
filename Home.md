@@ -33,7 +33,7 @@
 | 时间 | 新增用户数 | 1日留存 | 2日留存 | 3日留存 | 4日留存 | 5日留存 | 6日留存 | 7日留存 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.3 | 233150 | 37.18% | 30.08% | 27.63% | 23.87% | 19.90% | 18.58% | 17.60% |
-| 2.4 | | | | | | | | |
+| 2.4 | 246341 | 38.61% | 30.25% | 27.42% | 21.80% | 19.47% | 18.32% | 17.41% |
 | 2.5 | | | | | | | | |
 | 2.6 | | | | | | | | |
 | 2.7 | | | | | | | | |
@@ -58,9 +58,8 @@
 
 根据用户时间日志统计每天的事件发生次数
 
-| 事件 | USER CREATED | USER FOLLOWED | USER UNFOLLOWED | MUSICAL LIKED | MUSICAL UNLIKED | MUSICAL RELEASED | MUSICAL DELETED | COMMENT LIKED | COMMENT UNLIKED | COMMENT CREATED | COMMENT DELETED |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2.3 | 233153 | 7624126 | 2125482 | 42982140 | 6821930 | 4016897 | 1583843 | 118286 | 5901 | 2331635 | 149642 |
+| 事件 | COMMENT CREATED | COMMENT DELETED | COMMENT LIKED | COMMENT UNLIKED | MUSICAL DELETED | MUSICAL LIKED | MUSICAL RELEASED | MUSICAL UNLIKED | USER CREATED | USER FOLLOWED | USER UNFOLLOWED |
+| 2.3 | 2331635 | 149642 | 118186 | 5901 | 1583843 | 42982140 | 4016897| 6821930 | 233153 | 7624126 | 2125482 |
 | 2.4 | | | | | | | | | | | |
 | 2.5 | | | | | | | | | | | |
 | 2.6 | | | | | | | | | | | |
