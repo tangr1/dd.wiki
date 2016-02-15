@@ -42,7 +42,7 @@
 
 #### 用户行为统计
 
-根据Nginx日志统计某用户一日内调用的后台API次数
+根据Nginx日志统计某用户一天内调用的后台API次数
 
 | 时间 | 日活用户数 | 1次 | 2次 | 3次 | 4次 | 5次 | 6次 | 7次 | 8次 | 9次 | 10次及以上 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -55,6 +55,8 @@
 | 2.9 | | | | | | | | | | | |
 
 #### 用户事件统计
+
+根据用户时间日志统计每天的事件发生次数
 
 | 事件 | USER_CREATED | USER_FOLLOWED | USER_UNFOLLOWED | MUSICAL_LIKED | MUSICAL_UNLIKED | MUSICAL_RELEASED | MUSICAL_DELETED | COMMENT_LIKED | COMMENT_UNLIKED | COMMENT_CREATED | COMMENT_DELETED |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
