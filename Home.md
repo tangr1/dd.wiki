@@ -60,7 +60,7 @@
 
 | 事件 | USER_CREATED | USER_FOLLOWED | USER_UNFOLLOWED | MUSICAL_LIKED | MUSICAL_UNLIKED | MUSICAL_RELEASED | MUSICAL_DELETED | COMMENT_LIKED | COMMENT_UNLIKED | COMMENT_CREATED | COMMENT_DELETED |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2.3 | | | | | | | | | | | |
+| 2.3 | 233153 | 7624126 | 2125482 | 42982140 | 6821930 | 4016897 | 1583843 | 118286 | 5901 | 2331635 | 149642 |
 | 2.4 | | | | | | | | | | | |
 | 2.5 | | | | | | | | | | | |
 | 2.6 | | | | | | | | | | | |
