@@ -59,6 +59,7 @@
 根据用户时间日志统计每天的事件发生次数
 
 | 事件 | COMMENT CREATED | COMMENT DELETED | COMMENT LIKED | COMMENT UNLIKED | MUSICAL DELETED | MUSICAL LIKED | MUSICAL RELEASED | MUSICAL UNLIKED | USER CREATED | USER FOLLOWED | USER UNFOLLOWED |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.3 | 2331635 | 149642 | 118186 | 5901 | 1583843 | 42982140 | 4016897| 6821930 | 233153 | 7624126 | 2125482 |
 | 2.4 | | | | | | | | | | | |
 | 2.5 | | | | | | | | | | | |
